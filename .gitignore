@@ -13,10 +13,8 @@ env/
 # Data
 data/raw/*
 data/processed/*
-data/sample/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
-!data/sample/.gitkeep
 !data/*.py
 !data/*.md
 
@@ -30,3 +28,6 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Scratch scripts
+scratch/
